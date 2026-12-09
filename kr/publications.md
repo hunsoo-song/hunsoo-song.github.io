@@ -8,6 +8,8 @@ permalink: /kr/publications/
 
 <small>\* 교신저자</small>
 
+- Jimin Hwang, **Hunsoo Song**\* (in press). High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings. *ISPRS Journal of Photogrammetry and Remote Sensing*. [[Accepted Manuscript (PDF)]](/assets/papers/Hwang_Song_2026_ISPRS_accepted_manuscript.pdf)
+- Jimin Hwang, Doyoung Jeong, **Hunsoo Song**\* (in press). Stable accuracy, drifting reliability: Recursive pseudo-label reuse in land-cover mapping with geospatial foundation embeddings. *GIScience & Remote Sensing*. [[Accepted Manuscript (PDF)]](/assets/papers/Hwang_Jeong_Song_2026_GISRS_accepted_manuscript.pdf)
 - Yeonjae Kim, **Hunsoo Song**\*, Songlin Fei, Jinha Jung (2026). [Transforming leaf-off LiDAR to leaf-on canopy height models using deep learning](https://doi.org/10.1080/15481603.2026.2740327). *GIScience & Remote Sensing, 63(1)*.
 - Jungoung Kim, **Hunsoo Song**\* (2026). [How reliable are geospatial foundation model embeddings for cross-city urban mapping?](https://doi.org/10.1109/LGRS.2026.3732001) *IEEE Geoscience and Remote Sensing Letters, 23, 5003105*.
 - **Hunsoo Song**, Jinha Jung (2025). [Unsupervised surface water mapping with airborne LiDAR data by leveraging physical properties of water](https://www.tandfonline.com/doi/full/10.1080/15481603.2024.2437252). *GIScience & Remote Sensing, 62(1), 2437252.*

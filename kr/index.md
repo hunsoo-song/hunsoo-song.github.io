@@ -14,6 +14,12 @@ GSEL(Geospatial Science and Engineering Lab)은 공간 데이터 사이언스와
 
 ## 소식
 
+- **2026.11.09** — BK21 초청 세미나: 김민호 박사 (Stanford University, Stanford Urban Resilience Initiative 박사후연구원), *"Multi-scale Analysis of Wildfire Risks in the Built and Natural Environments"*
+
+- **2026.11** — 공간 파운데이션 모델 임베딩을 활용해 전지구 표고 자료로부터 고해상도 지형(DTM)을 매핑하는 연구(황지민, 송헌수)가 *ISPRS Journal of Photogrammetry and Remote Sensing*에 게재 승인되었습니다. [[Accepted Manuscript]](/assets/papers/Hwang_Song_2026_ISPRS_accepted_manuscript.pdf)
+
+- **2026.11** — 공간 파운데이션 임베딩 기반 토지피복 매핑에서 의사 레이블(pseudo-label)의 재귀적 재사용을 분석한 연구(황지민, 정도영, 송헌수)가 *GIScience & Remote Sensing*에 게재 승인되었습니다. [[Accepted Manuscript]](/assets/papers/Hwang_Jeong_Song_2026_GISRS_accepted_manuscript.pdf)
+
 - **2026.10.27** — BK21 초청 세미나: 장안진 교수 (Michigan State University), *"From Drones to Satellites: Remote Sensing and AI for Environmental Monitoring"*
 
 - **2026.10.26** — BK21 초청 세미나: 이은탁 교수 (고려대학교), *"Assessing the Resilience of Urban Metro Stations Under Large-Scale Sporting Events Using Smart Card Data: A Case Study in Seoul"*
