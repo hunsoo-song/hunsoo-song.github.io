@@ -14,11 +14,11 @@ GSEL(pronounced *"Gee-sel"*) is a research group dedicated to advancing geospati
 
 ## News
 
-- **Nov 9, 2026** — We hosted Dr. Minho Kim (Postdoctoral Scholar, Stanford Urban Resilience Initiative, Stanford University) for a BK21 invited seminar, *"Multi-scale Analysis of Wildfire Risks in the Built and Natural Environments."*
-
-- **Nov 2026** — Our paper on high-resolution terrain mapping from global elevation products using geospatial foundation model embeddings (Jimin Hwang & Hunsoo Song) was accepted in *ISPRS Journal of Photogrammetry and Remote Sensing*. [[Accepted Manuscript]](/assets/papers/Hwang_Song_2026_ISPRS_accepted_manuscript.pdf)
+- **Nov 2026** — Our paper on high-resolution terrain mapping from global elevation products using geospatial foundation model embeddings (Jimin Hwang & Hunsoo Song) was accepted in *ISPRS Journal of Photogrammetry and Remote Sensing*. [[Accepted Manuscript]](/assets/papers/Hwang_Song_2026_ISPRS_accepted_manuscript.pdf) [[arXiv]](https://arxiv.org/abs/2612.13604)
 
 - **Nov 2026** — Our paper on recursive pseudo-label reuse in land-cover mapping with geospatial foundation embeddings (Jimin Hwang, Doyoung Jeong & Hunsoo Song) was accepted in *GIScience & Remote Sensing*. [[Accepted Manuscript]](/assets/papers/Hwang_Jeong_Song_2026_GISRS_accepted_manuscript.pdf)
+
+- **Nov 9, 2026** — We hosted Dr. Minho Kim (Postdoctoral Scholar, Stanford Urban Resilience Initiative, Stanford University) for a BK21 invited seminar, *"Multi-scale Analysis of Wildfire Risks in the Built and Natural Environments."*
 
 - **Oct 27, 2026** — We hosted Prof. Anjin Chang (Michigan State University) for a BK21 invited seminar, *"From Drones to Satellites: Remote Sensing and AI for Environmental Monitoring."*
 
